@@ -1,0 +1,50 @@
+# Ignore all directories in root
+*/
+
+# But track Python files in root
+!*.py
+
+# Track markdown files
+!*.md
+
+# Track configuration files
+!*.json
+!*.yaml
+!*.yml
+!*.txt
+!*.cfg
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore virtual environments
+venv/
+env/
+ENV/
+
+# Ignore output directories (already excluded by */ but explicit)
+output*/
+frequency*/
+clips/
+4th_Floor*/
+Building*/
+Sonata*/
+logs/
